@@ -1,0 +1,16 @@
+*.exe
+*.dll
+*.lib
+*.a
+*.o
+*.obj
+*.out
+*.pdb
+*.ilk
+*.stackdump
+
+logs/
+saves/
+
+.DS_Store
+Thumbs.db
